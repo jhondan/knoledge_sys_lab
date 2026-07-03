@@ -1,0 +1,38 @@
+server:
+  port: 8081
+
+spring:
+#  redis:
+#    host: 127.0.0.1
+#    port: 6379
+#    password:
+#    database: 0
+#    timeout: 10000ms
+
+  datasource:
+     driver-class-name: com.mysql.cj.jdbc.Driver
+     url: jdbc:mysql://127.0.0.1:3306/knowledge?useUnicode=true&characterEncoding=UTF-8&serverTimezone=Asia/Shanghai
+     username: 数据库名
+     password: 数据库密码
+
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.knowledge.entity
+  configuration:
+    local-cache-scope: statement # 关闭会话级缓存，每次查询都是新对象
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+
+logging: 
+  level: 
+   com.sanbox.mapper: TRACE
+   org.apache.ibatis: TRACE
+
+doubao:
+  api:
+    key: 豆包key
+    endpoint: https://ark.cn-beijing.volces.com/api/v3/chat/completions
+    model: doubao-seed-2-0-pro-260215
+

@@ -1,0 +1,14 @@
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/dto/BasicCollectDTO.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/controller/KnowledgeController.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/service/DoubaoApiService.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/dto/KnowledgeBaseDTO.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/entity/KnowledgeBase.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/mapper/SubjectDictMapper.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/SanboxApplication.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/config/CorsConfig.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/dto/FillDetailDTO.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/entity/SubjectDict.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/util/DoubaoApiClient.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/mapper/KnowledgeBaseMapper.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/service/KnowledgeCollectService.java
+/Volumes/ExtremeSSD/Documents/ytworkspace/knoledge_sys/src/main/java/com/knowledge/config/MyBatisPlusConfig.java
